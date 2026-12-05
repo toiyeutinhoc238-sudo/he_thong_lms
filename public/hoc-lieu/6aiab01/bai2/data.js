@@ -124,7 +124,7 @@ export const bai2Module = {
       "timeLimitMinutes": 8,
       "shuffleQuestions": false,
       "maxAttempts": 0,
-      "description": "Bài trắc nghiệm củng cố Bài 2 (5 câu, thang 10 điểm, ngưỡng đạt ≥ 7/10 điểm) về 3 lợi ích của AI, công thức câu lệnh 3 thành phần và Cẩm nang 4 KHÔNG.",
+      "description": "Bài trắc nghiệm củng cố Bài 2 (5 câu, thang 10 điểm, ngưỡng đạt ≥ 7/10 điểm) về 3 lợi ích của AI, câu lệnh 3 phần (ngữ cảnh, nhiệm vụ cụ thể, hình thức trình bày) và cách dùng công cụ AI an toàn, đúng mục đích.",
       "quizQuestions": [
         {
           "id": "ai6-b2-q1",
