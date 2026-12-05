@@ -38,7 +38,7 @@ export const bai4Module = {
       "isRequired": true,
       "type": "forum",
       "durationMinutes": 5,
-      "description": "(Hình 4.1. Minh trao đổi với An và Khoa về danh sách video được hệ thống AI gợi ý)\n\nTrên các nền tảng xem video, nghe nhạc hoặc tìm kiếm thông tin trực tuyến, hệ thống gợi ý (Recommender Systems) sử dụng thuật toán AI để ghi nhận các video em đã xem, thời gian xem và những nội dung em nhấn thích.\n\n1. Việc hệ thống AI tự động đề xuất các nội dung phù hợp với sở thích mang lại thuận tiện gì cho người sử dụng?\n\n2. Theo em, để đưa ra được những gợi ý chính xác như vậy, hệ thống AI đã phải thu thập những dữ liệu gì từ người dùng?"
+      "description": "(Hình 4.1. Minh trao đổi với An và Khoa về danh sách video được hệ thống AI gợi ý)\n\nTrên các nền tảng xem video, nghe nhạc hoặc tìm kiếm thông tin trực tuyến, hệ thống gợi ý (Recommender Systems) sử dụng thuật toán AI để ghi nhận các video em đã xem, thời gian xem và những nội dung em nhấn thích.\n\nNhiệm vụ: Đọc tình huống của Minh, Khoa và An (Hình 4.1). Với sự đồng ý của cha mẹ, em mở ứng dụng xem video quen thuộc trên thiết bị của gia đình, quan sát 10 video đầu tiên trên trang chủ và đếm xem có bao nhiêu video trùng với chủ đề em vừa xem hoặc tìm kiếm gần đây. Sau đó bấm “Thêm chủ đề thảo luận” và đăng 1 bài trả lời 2 câu hỏi sau, nêu kết quả đếm của em làm dẫn chứng (ví dụ: “7/10 video trùng với sở thích của em”):\n\n1. Việc hệ thống AI tự động đề xuất các nội dung phù hợp với sở thích mang lại thuận tiện gì cho người sử dụng?\n\n2. Theo em, để đưa ra được những gợi ý chính xác như vậy, hệ thống AI đã phải thu thập những dữ liệu gì từ người dùng?"
     },
     {
       "id": "ai6-b4-act-m1510",
