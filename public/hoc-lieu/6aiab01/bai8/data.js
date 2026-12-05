@@ -229,7 +229,7 @@ export const bai8Module = {
       "name": "1.KHBD_Bai8_ConNguoiLamChuAI.docx",
       "filename": "1.KHBD.docx",
       "url": "/hoc-lieu/6aiab01/bai8/1.KHBD.docx",
-      "size": "62 KB",
+      "size": "2.5 MB",
       "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
       "fileType": "word",
       "folder": "BÀI 8: CON NGƯỜI LÀM CHỦ TRÍ TUỆ NHÂN TẠO",

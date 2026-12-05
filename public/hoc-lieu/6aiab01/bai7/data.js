@@ -229,7 +229,7 @@ export const bai7Module = {
       "name": "1.KHBD_Bai7_QuyenRiengTu_KyNangTuVeSo.docx",
       "filename": "1.KHBD.docx",
       "url": "/hoc-lieu/6aiab01/bai7/1.KHBD.docx",
-      "size": "66 KB",
+      "size": "2.2 MB",
       "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
       "fileType": "word",
       "folder": "BÀI 7: QUYỀN RIÊNG TƯ VÀ KỸ NĂNG TỰ VỆ SỐ",

@@ -280,7 +280,7 @@ export const bai6Module = {
       "name": "1.KHBD_Bai6_DuLieuCaNhanLaTaiSan.docx",
       "filename": "1.KHBD.docx",
       "url": "/hoc-lieu/6aiab01/bai6/1.KHBD.docx",
-      "size": "63 KB",
+      "size": "1.4 MB",
       "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
       "fileType": "word",
       "folder": "BÀI 6: DỮ LIỆU CÁ NHÂN LÀ TÀI SẢN CỦA MỖI CON NGƯỜI",

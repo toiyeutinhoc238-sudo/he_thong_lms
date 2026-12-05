@@ -242,7 +242,7 @@ export const bai5Module = {
       "name": "1.KHBD_Bai5_DanhGiaDoAnToanAI.docx",
       "filename": "1.KHBD.docx",
       "url": "/hoc-lieu/6aiab01/bai5/1.KHBD.docx",
-      "size": "64 KB",
+      "size": "2.1 MB",
       "mimetype": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
       "fileType": "word",
       "folder": "BÀI 5: ĐÁNH GIÁ ĐỘ AN TOÀN CỦA TRÍ TUỆ NHÂN TẠO",
