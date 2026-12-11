@@ -1,5 +1,5 @@
 // public/hoc-lieu/6aiab01/bai4/data.js
-// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 5/12/2026
+// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 11/12/2026
 export const bai4Module = {
   "id": "module-lesson-4",
   "courseId": "6AIAB01",
@@ -28,7 +28,7 @@ export const bai4Module = {
       "isRequired": true,
       "type": "document",
       "durationMinutes": 3,
-      "description": "🎯 Mục tiêu bài học (Bài 4)\n\n• Chỉ ra được mặt tích cực và hạn chế của một số tính năng AI cụ thể (ví dụ: thu thập dữ liệu gợi ý nội dung, nhận diện khuôn mặt/giọng nói, tạo sinh nội dung).\n\n• Nêu được biện pháp sử dụng hợp lí để phát huy mặt tích cực và hạn chế tác động tiêu cực của các tính năng AI.\n\nLộ trình học tập (1 tiết – 45 phút trực tuyến trên LMS): Khởi động trên diễn đàn (Module 2, 5 phút) → Xem video tương tác, đọc trang Hoạt động 2.1, 2.2 (Module 3 & 4, 15 phút) → Làm bài trắc nghiệm (đạt từ 8/10 điểm) và Bài tập Luyện tập Bài 4 (Module 5, 12 phút) → Nộp bài Vận dụng (Module 6, 13 phút).\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 1–3 (AI hoạt động dựa trên dữ liệu do con người cung cấp) và Bài 7, Bài 9 Tin học 6 (tìm kiếm thông tin và an toàn thông tin trên Internet)."
+      "description": "🎯 Mục tiêu bài học (Bài 4)\n\n• Chỉ ra được mặt tích cực và hạn chế của một số tính năng AI cụ thể (ví dụ: thu thập dữ liệu gợi ý nội dung, nhận diện khuôn mặt/giọng nói, tạo sinh nội dung).\n\n• Nêu được biện pháp sử dụng hợp lí để phát huy mặt tích cực và hạn chế tác động tiêu cực của các tính năng AI.\n\nLộ trình học tập (1 tiết – 45 phút trực tuyến trên LMS): Khởi động trên diễn đàn (mục Khởi động, 5 phút) → Xem video tương tác, đọc trang Hoạt động 2.1, 2.2 (mục Khám phá, 15 phút) → Làm bài trắc nghiệm (đạt từ 8/10 điểm) và Bài tập Luyện tập Bài 4 (mục Luyện tập, 12 phút) → Nộp bài Vận dụng (mục Vận dụng, 13 phút).\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 1–3 (AI hoạt động dựa trên dữ liệu do con người cung cấp) và Bài 7, Bài 9 Tin học 6 (tìm kiếm thông tin và an toàn thông tin trên Internet)."
     },
     {
       "id": "ai6-b4-act-m47",
@@ -234,7 +234,7 @@ export const bai4Module = {
     {
       "id": "ai6-b4-act-m50",
       "moduleId": "module-lesson-4",
-      "title": "Hoạt động 4: Vận dụng – Kiểm soát thuật toán gợi ý",
+      "title": "Hoạt động 4: Vận dụng – Hai mặt của một tính năng AI gia đình hay dùng",
       "isCompleted": false,
       "isRequired": true,
       "type": "assignment",

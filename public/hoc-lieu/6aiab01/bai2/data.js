@@ -1,5 +1,5 @@
 // public/hoc-lieu/6aiab01/bai2/data.js
-// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 5/12/2026
+// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 11/12/2026
 export const bai2Module = {
   "id": "module-lesson-2",
   "courseId": "6AIAB01",
@@ -28,7 +28,7 @@ export const bai2Module = {
       "isRequired": true,
       "type": "document",
       "durationMinutes": 3,
-      "description": "🎯 Mục tiêu bài học (Bài 2)\n\n• Trình bày được lợi ích của AI trong việc hỗ trợ học hỏi, rèn luyện kĩ năng và mở rộng hiểu biết khi sử dụng đúng cách.\n\n• Sử dụng được công cụ AI phù hợp lứa tuổi để hỗ trợ một nhiệm vụ học tập đơn giản và diễn đạt lại điều đã học thêm.\n\nLộ trình học tập (1 tiết – 45 phút trực tuyến trên LMS): Khởi động trên diễn đàn (Module 2) → Xem video tương tác, đọc trang Hoạt động 2.1, 2.2 (Module 3 & 4) → Làm bài trắc nghiệm (đạt từ 7/10 điểm) và Luyện tập “Hỏi đúng – Trúng đáp án” (Module 5) → Vận dụng “Nhà báo nhí” và Thuật ngữ (Module 6).\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 1 (AI là công cụ do con người tạo ra và điều khiển để hỗ trợ con người) và kĩ năng sử dụng trình duyệt web, gõ văn bản tiếng Việt đã học ở môn Tin học 6."
+      "description": "🎯 Mục tiêu bài học (Bài 2)\n\n• Trình bày được lợi ích của AI trong việc hỗ trợ học hỏi, rèn luyện kĩ năng và mở rộng hiểu biết khi sử dụng đúng cách.\n\n• Sử dụng được công cụ AI phù hợp lứa tuổi để hỗ trợ một nhiệm vụ học tập đơn giản và diễn đạt lại điều đã học thêm.\n\nLộ trình học tập (1 tiết – 45 phút trực tuyến trên LMS): Khởi động trên diễn đàn (mục Khởi động) → Xem video tương tác, đọc trang Hoạt động 2.1, 2.2 (mục Khám phá) → Làm bài trắc nghiệm (đạt từ 7/10 điểm) và Luyện tập “Hỏi đúng – Trúng đáp án” (mục Luyện tập) → Vận dụng “Nhà báo nhí” và Thuật ngữ (mục Vận dụng).\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 1 (AI là công cụ do con người tạo ra và điều khiển để hỗ trợ con người) và kĩ năng sử dụng trình duyệt web, gõ văn bản tiếng Việt đã học ở môn Tin học 6."
     },
     {
       "id": "ai6-b2-act-m35",

@@ -1,5 +1,5 @@
 // public/hoc-lieu/6aiab01/bai1/data.js
-// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 5/12/2026
+// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 11/12/2026
 export const bai1Module = {
   "id": "module-lesson-1",
   "courseId": "6AIAB01",
@@ -28,7 +28,7 @@ export const bai1Module = {
       "isRequired": true,
       "type": "document",
       "durationMinutes": 3,
-      "description": "🎯 Mục tiêu bài học (Bài 1)\n\n• Giải thích được Trí tuệ nhân tạo (AI) là sản phẩm do con người tạo ra, lập trình và điều khiển; AI không tự sinh ra và không hoạt động độc lập.\n\n• Nêu được ví dụ về một số công cụ AI quen thuộc và chỉ ra vai trò của con người trong việc tạo ra chúng.\n\n• Trình bày được vai trò của AI chỉ là công cụ hỗ trợ; con người đưa ra quyết định cuối cùng và chịu trách nhiệm.\n\nLộ trình học tập (2 tiết):\n\n• Tiết 1 – Tự học trực tuyến trên LMS (45 phút): Khởi động trên diễn đàn (Module 2) → Xem video tương tác “Cách AI hoạt động”, đọc Hình 1.2, 1.3 và làm Hoạt động 2.2 (Module 3 & 4) → Làm bài trắc nghiệm (đạt từ 8/10 điểm) và Bài tập Luyện tập Bài 1 (Module 5).\n\n• Tiết 2 – Học trực tiếp trên lớp (45 phút): Trò chơi “Người cầm lái thông thái”, thảo luận tình huống SGK và viết “Tuyên ngôn làm chủ AI”; sau giờ học nộp bài Vận dụng trên LMS (Module 6).\n\nÔn tập kiến thức nền: Nhớ lại kiến thức môn Tin học 6: máy tính hoạt động theo chương trình (thuật toán) do con người viết ra."
+      "description": "🎯 Mục tiêu bài học (Bài 1)\n\n• Giải thích được Trí tuệ nhân tạo (AI) là sản phẩm do con người tạo ra, lập trình và điều khiển; AI không tự sinh ra và không hoạt động độc lập.\n\n• Nêu được ví dụ về một số công cụ AI quen thuộc và chỉ ra vai trò của con người trong việc tạo ra chúng.\n\n• Trình bày được vai trò của AI chỉ là công cụ hỗ trợ; con người đưa ra quyết định cuối cùng và chịu trách nhiệm.\n\nLộ trình học tập (2 tiết):\n\n• Tiết 1 – Tự học trực tuyến trên LMS (45 phút): Khởi động trên diễn đàn (mục Khởi động) → Xem video tương tác “Cách AI hoạt động”, đọc Hình 1.2, 1.3 và làm Hoạt động 2.2 (mục Khám phá) → Làm bài trắc nghiệm (đạt từ 8/10 điểm) và Bài tập Luyện tập Bài 1 (mục Luyện tập).\n\n• Tiết 2 – Học trực tiếp trên lớp (45 phút): Trò chơi “Người cầm lái thông thái”, thảo luận tình huống SGK và viết “Tuyên ngôn làm chủ AI”; sau giờ học nộp bài Vận dụng trên LMS (mục Vận dụng).\n\nÔn tập kiến thức nền: Nhớ lại kiến thức môn Tin học 6: máy tính hoạt động theo chương trình (thuật toán) do con người viết ra."
     },
     {
       "id": "ai6-b1-act-m30",

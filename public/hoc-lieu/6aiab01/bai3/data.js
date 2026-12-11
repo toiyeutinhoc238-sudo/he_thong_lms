@@ -1,5 +1,5 @@
 // public/hoc-lieu/6aiab01/bai3/data.js
-// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 5/12/2026
+// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 11/12/2026
 export const bai3Module = {
   "id": "module-lesson-3",
   "courseId": "6AIAB01",
@@ -28,7 +28,7 @@ export const bai3Module = {
       "isRequired": true,
       "type": "document",
       "durationMinutes": 3,
-      "description": "🎯 Mục tiêu bài học (Bài 3)\n\n• Giải thích được vì sao kết quả do công cụ AI đưa ra có thể không chính xác hoặc thiếu tin cậy.\n\n• Thực hiện được việc kiểm tra lại kết quả do AI đưa ra (đối chiếu với sách giáo khoa, nguồn tin cậy khác hoặc hỏi thầy cô) trước khi sử dụng.\n\nLộ trình học tập (1 tiết – học trực tiếp trên lớp kết hợp LMS):\n\n• Trước giờ học (trên LMS): Đọc trang này và đăng bài trên diễn đàn Khởi động (Module 2).\n\n• Trên lớp (45 phút): Tìm hiểu Hoạt động 2.1, 2.2 cùng thầy cô (Module 3 & 4), trò chơi “Phòng thí nghiệm thực chứng thông tin” và thảo luận cặp đôi.\n\n• Sau giờ học (trên LMS): Làm bài trắc nghiệm (đạt từ 8/10 điểm) và Bài tập Luyện tập Bài 3 (Module 5) → Nộp bài Vận dụng (Module 6).\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 2 (sử dụng công cụ AI hỗ trợ học tập) và Bài 7 Tin học 6 (tìm kiếm thông tin trên Internet, ưu tiên nguồn chính thống)."
+      "description": "🎯 Mục tiêu bài học (Bài 3)\n\n• Giải thích được vì sao kết quả do công cụ AI đưa ra có thể không chính xác hoặc thiếu tin cậy.\n\n• Thực hiện được việc kiểm tra lại kết quả do AI đưa ra (đối chiếu với sách giáo khoa, nguồn tin cậy khác hoặc hỏi thầy cô) trước khi sử dụng.\n\nLộ trình học tập (1 tiết – học trực tiếp trên lớp kết hợp LMS):\n\n• Trước giờ học (trên LMS): Đọc trang này và đăng bài trên diễn đàn Khởi động (mục Khởi động).\n\n• Trên lớp (45 phút): Tìm hiểu Hoạt động 2.1, 2.2 cùng thầy cô (mục Khám phá), trò chơi “Phòng thí nghiệm thực chứng thông tin” và thảo luận cặp đôi.\n\n• Sau giờ học (trên LMS): Làm bài trắc nghiệm (đạt từ 8/10 điểm) và Bài tập Luyện tập Bài 3 (mục Luyện tập) → Nộp bài Vận dụng (mục Vận dụng).\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 2 (sử dụng công cụ AI hỗ trợ học tập) và Bài 7 Tin học 6 (tìm kiếm thông tin trên Internet, ưu tiên nguồn chính thống)."
     },
     {
       "id": "ai6-b3-act-m42",

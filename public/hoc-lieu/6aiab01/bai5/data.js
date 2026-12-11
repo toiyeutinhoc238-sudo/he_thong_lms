@@ -1,5 +1,5 @@
 // public/hoc-lieu/6aiab01/bai5/data.js
-// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 5/12/2026
+// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 11/12/2026
 export const bai5Module = {
   "id": "module-lesson-5",
   "courseId": "6AIAB01",
@@ -28,7 +28,7 @@ export const bai5Module = {
       "isRequired": true,
       "type": "document",
       "durationMinutes": 3,
-      "description": "🎯 Mục tiêu bài học (6.B2.1)\n\n• Đặt được một số câu hỏi đơn giản để kiểm tra tính an toàn và minh bạch của ứng dụng AI.\n\n• Áp dụng được các câu hỏi kiểm tra để nhận xét đơn giản về mức độ an toàn, phù hợp của một số công cụ AI.\n\nLộ trình học tập (3 giai đoạn): Tự học khởi động trên LMS → Học trực tiếp 45 phút → Luyện tập, trắc nghiệm và vận dụng trên LMS.\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 4 (Hai mặt của tính năng AI) và Bài 9 Tin học 6 (An toàn thông tin trên Internet) trước khi bắt đầu Module 2."
+      "description": "🎯 Mục tiêu bài học (6.B2.1)\n\n• Đặt được một số câu hỏi đơn giản để kiểm tra tính an toàn và minh bạch của ứng dụng AI.\n\n• Áp dụng được các câu hỏi kiểm tra để nhận xét đơn giản về mức độ an toàn, phù hợp của một số công cụ AI.\n\nLộ trình học tập (3 giai đoạn): Tự học khởi động trên LMS → Học trực tiếp 45 phút → Luyện tập, trắc nghiệm và vận dụng trên LMS.\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 4 (Hai mặt của tính năng AI) và Bài 9 Tin học 6 (An toàn thông tin trên Internet) trước khi bắt đầu mục Khởi động."
     },
     {
       "id": "ai6-b5-act-m329",

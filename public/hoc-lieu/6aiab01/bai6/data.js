@@ -1,5 +1,5 @@
 // public/hoc-lieu/6aiab01/bai6/data.js
-// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 5/12/2026
+// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 11/12/2026
 export const bai6Module = {
   "id": "module-lesson-6",
   "courseId": "6AIAB01",
@@ -28,7 +28,7 @@ export const bai6Module = {
       "isRequired": true,
       "type": "document",
       "durationMinutes": 3,
-      "description": "🎯 Mục tiêu bài học (6.A3.3)\n\n• Giải thích được dữ liệu cá nhân (hình ảnh, giọng nói, họ tên, địa chỉ, thông tin học tập, thói quen sử dụng mạng,...) là tài sản của mỗi người.\n\n• Trình bày được chỉ chủ sở hữu mới có quyền quyết định việc chia sẻ hoặc cho phép sử dụng dữ liệu cá nhân của mình.\n\nLộ trình học tập (4 chặng trực tuyến – 45 phút): Khởi động → Hình thành kiến thức (HĐ 2.1 & HĐ 2.2) → Luyện tập & Trắc nghiệm → Vận dụng và nhiệm vụ nối tiếp.\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 4–5 AI và Bài 9 Tin học 6 (An toàn thông tin trên Internet) trước khi bắt đầu Module 2."
+      "description": "🎯 Mục tiêu bài học (6.A3.3)\n\n• Giải thích được dữ liệu cá nhân (hình ảnh, giọng nói, họ tên, địa chỉ, thông tin học tập, thói quen sử dụng mạng,...) là tài sản của mỗi người.\n\n• Trình bày được chỉ chủ sở hữu mới có quyền quyết định việc chia sẻ hoặc cho phép sử dụng dữ liệu cá nhân của mình.\n\nLộ trình học tập (4 chặng trực tuyến – 45 phút): Khởi động → Hình thành kiến thức (HĐ 2.1 & HĐ 2.2) → Luyện tập & Trắc nghiệm → Vận dụng và nhiệm vụ nối tiếp.\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 4–5 AI và Bài 9 Tin học 6 (An toàn thông tin trên Internet) trước khi bắt đầu mục Khởi động."
     },
     {
       "id": "ai6-b6-act-m867",

@@ -1,5 +1,5 @@
 // public/hoc-lieu/6aiab01/bai7/data.js
-// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 5/12/2026
+// Đồng bộ theo khóa học trên Moodle (elearning.fit.hcmue.edu.vn, khóa id=15) ngày 11/12/2026
 export const bai7Module = {
   "id": "module-lesson-7",
   "courseId": "6AIAB01",
@@ -28,7 +28,7 @@ export const bai7Module = {
       "isRequired": true,
       "type": "document",
       "durationMinutes": 3,
-      "description": "🎯 Mục tiêu bài học (6.A3.4)\n\n• Trình bày được khái niệm quyền riêng tư ở mức đơn giản trong môi trường số.\n\n• Nêu được tác hại khi dữ liệu cá nhân bị sử dụng sai mục đích và ý nghĩa của việc bảo vệ quyền riêng tư đối với sự an toàn, danh dự và tự do của con người.\n\n• Nhận biết được các cách ứng phó ban đầu khi có nguy cơ mất an toàn dữ liệu cá nhân (dừng chia sẻ; báo cho cha mẹ, thầy cô; báo cáo trên nền tảng).\n\nLộ trình học tập (4 chặng trực tuyến – 45 phút): Khởi động → Hình thành kiến thức (HĐ 2.1 & HĐ 2.2) → Luyện tập & Trắc nghiệm → Vận dụng và nhiệm vụ nối tiếp.\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 6 AI (Dữ liệu cá nhân là tài sản) và Bài 9 Tin học 6 trước khi bắt đầu Module 2."
+      "description": "🎯 Mục tiêu bài học (6.A3.4)\n\n• Trình bày được khái niệm quyền riêng tư ở mức đơn giản trong môi trường số.\n\n• Nêu được tác hại khi dữ liệu cá nhân bị sử dụng sai mục đích và ý nghĩa của việc bảo vệ quyền riêng tư đối với sự an toàn, danh dự và tự do của con người.\n\n• Nhận biết được các cách ứng phó ban đầu khi có nguy cơ mất an toàn dữ liệu cá nhân (dừng chia sẻ; báo cho cha mẹ, thầy cô; báo cáo trên nền tảng).\n\nLộ trình học tập (4 chặng trực tuyến – 45 phút): Khởi động → Hình thành kiến thức (HĐ 2.1 & HĐ 2.2) → Luyện tập & Trắc nghiệm → Vận dụng và nhiệm vụ nối tiếp.\n\nÔn tập kiến thức nền: Nhớ lại kiến thức Bài 6 AI (Dữ liệu cá nhân là tài sản) và Bài 9 Tin học 6 trước khi bắt đầu mục Khởi động."
     },
     {
       "id": "ai6-b7-act-m876",
