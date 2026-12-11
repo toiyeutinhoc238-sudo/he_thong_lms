@@ -108,7 +108,7 @@ export const bai8Module = {
         },
         {
           "id": "ai6-b8-q2",
-          "question": "Câu 2: Theo Bộ Giáo dục Hoa Kỳ (U.S. Department of Education, 2023), lí do CỐT LÕI khiến con người luôn phải giữ vai trò quyết định cuối cùng thay vì phó mặc cho AI là gì?",
+          "question": "Câu 2: Theo SGK Bài 8, lí do CỐT LÕI khiến con người luôn phải giữ vai trò quyết định cuối cùng thay vì phó mặc cho AI là gì?",
           "options": [
             "Vì hệ thống AI không thể xử lí các phép tính số học hay tìm kiếm dữ liệu nhanh bằng con người",
             "Vì AI không có khả năng phán đoán theo ngữ cảnh rộng về điều kiện thực tế biến đổi, đạo đức, cảm xúc và sự an toàn như con người",
@@ -122,7 +122,7 @@ export const bai8Module = {
             "AI đã và đang đưa ra nhiều gợi ý hữu ích trong y tế, giao thông, học tập — nhưng vẫn cần con người giám sát.",
             "Tiết kiệm điện năng không phải lí do cốt lõi của nguyên tắc “Human in the Loop” (Con người trong vòng lặp)."
           ],
-          "explanation": "U.S. Dept. of Education (2023, tr. 17): Con người giữ quyền quyết định cuối cùng vì AI thiếu khả năng phán đoán theo ngữ cảnh rộng."
+          "explanation": "Theo Mục 1 SGK Bài 8: AI không có khả năng phán đoán theo ngữ cảnh toàn diện như con người; con người luôn là chủ thể cân nhắc điều kiện thực tế và đưa ra quyết định cuối cùng."
         },
         {
           "id": "ai6-b8-q3",

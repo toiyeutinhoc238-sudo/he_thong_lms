@@ -105,11 +105,11 @@ export const bai7Module = {
           "correctAnswer": 1,
           "optionFeedback": [
             "Rất dễ nhầm! Deepfake là ghép khuôn mặt/giả giọng nói bằng AI, còn tung công khai địa chỉ/SĐT bí mật là Doxing.",
-            "Chính xác! Doxing (DP-REG 2023) là hành vi thu thập và phát tán công khai thông tin cá nhân bí mật để quấy rối hoặc đe dọa.",
+            "Chính xác! Doxing là hành vi thu thập và phát tán công khai thông tin cá nhân bí mật để quấy rối hoặc đe dọa.",
             "Filter Bubble là hiện tượng thuật toán gợi ý nội dung lặp lại một chiều (Bài 4).",
             "Hallucination là hiện tượng AI tự bịa đặt kiến thức sai sự thật (Bài 3)."
           ],
-          "explanation": "Thuật ngữ Bài 7 (DP-REG 2023): Phân biệt rõ Doxing (phơi bày dữ liệu bí mật) và Deepfake (giả mạo khuôn mặt, giọng nói)."
+          "explanation": "Thuật ngữ SGK Bài 7: Phân biệt rõ Doxing (phơi bày dữ liệu bí mật) và Deepfake (giả mạo khuôn mặt, giọng nói)."
         },
         {
           "id": "ai6-b7-q3",

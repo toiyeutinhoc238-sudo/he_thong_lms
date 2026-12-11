@@ -146,7 +146,7 @@ export const bai4Module = {
         },
         {
           "id": "ai6-b4-q2",
-          "question": "Câu 2: Hiện tượng “Bong bóng thông tin” (Filter Bubble – DP-REG 2023) xảy ra khi sử dụng hệ thống gợi ý AI được hiểu chính xác nhất là gì?",
+          "question": "Câu 2: Hiện tượng “Bong bóng thông tin” (Filter Bubble) xảy ra khi sử dụng hệ thống gợi ý AI được hiểu chính xác nhất là gì?",
           "options": [
             "Màn hình điện thoại hiển thị nhiều khung thông báo quảng cáo che kín phần nội dung video đang xem",
             "Thuật toán liên tục đẩy các nội dung lặp lại một chiều theo sở thích cũ khiến người dùng ít có cơ hội tiếp cận kiến thức và góc nhìn đa dạng khác",
@@ -160,7 +160,7 @@ export const bai4Module = {
             "Thuật toán gợi ý tối ưu theo mức độ thu hút sự chú ý chứ không tự động lọc sạch tin giả hay chỉ giữ lại bài giảng SGK.",
             "Filter Bubble là hiện tượng do thuật toán cá nhân hóa tạo ra, không phải lỗi đường truyền mạng."
           ],
-          "explanation": "Theo DP-REG (2023) & SGK Bài 4: “Bong bóng thông tin” khiến người dùng chỉ thấy những nội dung giống sở thích đã xem, hạn chế tư duy đa chiều."
+          "explanation": "Theo SGK Bài 4: “Bong bóng thông tin” khiến người dùng chỉ thấy những nội dung giống sở thích đã xem, ít có cơ hội tiếp cận các kiến thức mới mẻ, đa chiều."
         },
         {
           "id": "ai6-b4-q3",

@@ -95,21 +95,21 @@ export const bai3Module = {
         },
         {
           "id": "ai6-b3-q2",
-          "question": "Câu 2: Theo báo cáo của UNESCO (2023), vì sao mô hình ngôn ngữ AI đôi khi được ví như “Con vẹt ngẫu nhiên” (Stochastic Parrots)?",
+          "question": "Câu 2: Vì sao công cụ AI tạo sinh có thể đưa ra những câu trả lời nghe rất trôi chảy nhưng lại sai sự thật?",
           "options": [
             "Vì công cụ AI chỉ có khả năng đọc to văn bản bằng giọng nói giả lập chứ không hiển thị được chữ viết",
             "Vì AI chủ yếu dự đoán và ghép nối từ ngữ theo xác suất từ dữ liệu đã học mà không thực sự hiểu ý nghĩa hay kiểm chứng sự thật",
-            "Vì AI tự động ghi nhớ nguyên văn từng trang sách giáo khoa mới nhất nên câu trả lời luôn khớp 100% thực tế",
+            "Vì AI ghi nhớ nguyên văn từng trang sách giáo khoa nên chỉ trả lời sai ở những chỗ sách in nhầm",
             "Vì AI có khả năng suy luận độc lập như con người nhưng cố tình chọn đáp án ngẫu nhiên để kiểm tra người học"
           ],
           "correctAnswer": 1,
           "optionFeedback": [
-            "AI tạo sinh chủ yếu sinh văn bản; phép ẩn dụ “Con vẹt ngẫu nhiên” nói về cơ chế xử lí ngôn ngữ, không phải tính năng đọc thành tiếng.",
+            "Nhiều công cụ AI tạo sinh hiển thị câu trả lời bằng chữ viết. Việc đọc thành tiếng không phải là nguyên nhân làm câu trả lời sai sự thật.",
             "Chính xác! AI ghép các chuỗi từ hợp lí về mặt xác suất ngôn ngữ, chứ không hiểu bản chất thế giới thực hay tự đi xác minh sự thật.",
             "AI không lưu nguyên văn toàn bộ SGK mới nhất và rất dễ trộn lẫn hoặc làm sai lệch các con số, mốc lịch sử.",
             "AI không có ý thức hay ý định chủ quan để cố tình đánh đố người học."
           ],
-          "explanation": "Nguyên lý “Con vẹt ngẫu nhiên” (UNESCO 2023): AI dự đoán từ tiếp theo theo xác suất thống kê mà không có sự thấu hiểu thực tế."
+          "explanation": "Theo Mục 1 SGK Bài 3: Công cụ AI tạo sinh chỉ dự đoán câu trả lời dựa trên mẫu dữ liệu và xác suất, không thực sự hiểu sự thật trong thế giới thực."
         },
         {
           "id": "ai6-b3-q3",
