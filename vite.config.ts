@@ -1,21 +1,22 @@
-import { readdirSync, unlinkSync } from 'node:fs'
+import { readdirSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { defineConfig, loadEnv, type Plugin } from 'vite'
 import react from '@vitejs/plugin-react'
 
 // Các file .js trong public/hoc-lieu chứa đáp án trắc nghiệm và chỉ server.js dùng,
-// nên xóa khỏi dist để trang web tĩnh không phát ra cho học sinh.
-function removeAnswerFiles(): Plugin {
+// nên ghi rỗng trong dist để trang web tĩnh không phát ra cho học sinh.
+// Không xóa hẳn: Render vẫn phát file của lần triển khai trước nếu bản mới thiếu file đó.
+function blankAnswerFiles(): Plugin {
   let dir = ''
   return {
-    name: 'remove-answer-files',
+    name: 'blank-answer-files',
     apply: 'build',
     configResolved(config) {
       dir = resolve(config.root, config.build.outDir, 'hoc-lieu')
     },
     closeBundle() {
       for (const file of readdirSync(dir, { recursive: true, encoding: 'utf8' })) {
-        if (file.endsWith('.js')) unlinkSync(resolve(dir, file))
+        if (file.endsWith('.js')) writeFileSync(resolve(dir, file), '')
       }
     }
   }
@@ -27,7 +28,7 @@ export default defineConfig(({ mode }) => {
   const target = env.VITE_BACKEND_TARGET || 'http://localhost:5000'
 
   return {
-    plugins: [react(), removeAnswerFiles()],
+    plugins: [react(), blankAnswerFiles()],
     build: {
       chunkSizeWarningLimit: 550,
       rollupOptions: {
